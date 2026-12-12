@@ -19,10 +19,6 @@ Given an input query video, scan and analyse database of videos, and list videos
 ![Result GIF](https://github.com/avikola/reverse-video-search/blob/master/results/result.gif)
 
 <br/>
-
-***TODO : Improve design of the app.***
-
-<br/>
 <br/>
 <br/>
 <br/>
