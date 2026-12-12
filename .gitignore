@@ -25,3 +25,7 @@ hs_err_pid*
 /src/reverse_video_search/database/
 /src/reverse_video_search/query/
 out
+
+# IDE files
+.idea/
+*.iml
